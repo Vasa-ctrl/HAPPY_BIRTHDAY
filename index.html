@@ -1,33 +1,71 @@
 <!doctype html>
-<html class="no-js" lang="">
+<html class="no-js" lang="cs">
 
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title></title>
+  <title>Všechno nejlepší, Barunko!</title>
   <link rel="stylesheet" href="css/style.css">
-  <meta name="description" content="">
+  <meta name="description" content="Narozeninové přání pro Barunku k 20. narozeninám">
 
-  <meta property="og:title" content="">
-  <meta property="og:type" content="">
+  <meta property="og:title" content="Všechno nejlepší, Barunko!">
+  <meta property="og:type" content="website">
   <meta property="og:url" content="">
   <meta property="og:image" content="">
-  <meta property="og:image:alt" content="">
+  <meta property="og:image:alt" content="Narozeninové přání pro Barunku">
 
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" href="/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icon.png">
 
   <link rel="manifest" href="site.webmanifest">
-  <meta name="theme-color" content="#fafafa">
+  <meta name="theme-color" content="#ff7eb3">
 </head>
 
 <body>
+<main class="birthday-page">
+  <section class="card" aria-label="Narozeninové přání">
+    <p class="eyebrow">Speciální přání jen pro tebe</p>
+    <h1>Všechno nejlepší, Barunko!</h1>
 
-  <!-- Add your site or application content here -->
-  <p>Hello world! This is HTML5 Boilerplate.</p>
-  <script src="js/app.js"></script>
+    <div class="age-badge" aria-label="20. narozeniny">
+      <span>20</span>
+    </div>
 
+    <p id="birthdayText" class="birthday-text">
+      Ahoj Barunko, klikni na tlačítko a nech si postupně rozbalit svoje narozeninové překvapení.
+    </p>
+
+    <div class="buttons">
+      <button id="nextTextButton" class="button primary-button" type="button">
+        Pokračovat v přání
+      </button>
+
+      <button id="flowersButton" class="button secondary-button" type="button">
+        Kytičky a srdíčka
+      </button>
+    </div>
+
+    <div class="gif-gallery" aria-label="Narozeninové gify">
+      <img src="gifs/cool-fun.gif" alt="Veselý narozeninový gif">
+      <img src="gifs/ee42d91ece376e6847f6941b72269c76.gif" alt="Roztomilý narozeninový gif">
+      <img src="gifs/Spinosaurus-guitar.gif" alt="Spinosaurus hraje na kytaru">
+    </div>
+
+    <p class="hint">
+      Tip: zapni si zvuk, ať má přání tu správnou atmosféru.
+    </p>
+  </section>
+
+  <div id="floatingContainer" class="floating-container" aria-hidden="true"></div>
+
+  <audio id="backgroundMusic" loop>
+    <source src="background/The Stranglers - Golden Brown.mp3" type="audio/mpeg">
+    Tvůj prohlížeč nepodporuje přehrávání hudby.
+  </audio>
+</main>
+
+<script src="js/app.js"></script>
 </body>
 
 </html>
